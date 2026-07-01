@@ -201,14 +201,16 @@ This project is licensed under the MIT License - see the [LICENSE](./LICENSE) fi
 - **Issue Reporter**: [manveldavid](https://github.com/manveldavid) for identifying the timeout issue
 - **Microsoft Agent Framework**: For providing excellent AI agent abstractions
 
-## 📞 Support
+## 👋 About the Author
 
-- **Issues**: [GitHub Issues](https://github.com/elbruno/elbruno.OllamaSharp.Extensions/issues)
-- **Author**: [Bruno Capuano](https://github.com/elbruno)
-- **Blog**: [elbruno.com](https://www.elbruno.com)
+Hi! I'm **ElBruno** 🧡, a passionate developer and content creator exploring AI, .NET, and modern development practices.
 
----
+**Made with ❤️ by [ElBruno](https://github.com/elbruno)**
 
-<p align="center">
-  <strong>Built with ❤️ for the .NET community</strong>
-</p>
+If you like this project, consider following my work across platforms:
+
+- 📻 **Podcast**: [No Tienen Nombre](https://notienenombre.com) — Spanish-language episodes on AI, development, and tech culture
+- 💻 **Blog**: [ElBruno.com](https://elbruno.com) — Deep dives on embeddings, RAG, .NET, and local AI
+- 📺 **YouTube**: [youtube.com/elbruno](https://www.youtube.com/elbruno) — Demos, tutorials, and live coding
+- 🔗 **LinkedIn**: [@elbruno](https://www.linkedin.com/in/elbruno/) — Professional updates and insights
+- 𝕏 **Twitter**: [@elbruno](https://www.x.com/elbruno/) — Quick tips, releases, and tech news
